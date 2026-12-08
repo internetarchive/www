@@ -5,7 +5,6 @@ import './item-tiles.js'
 // import { log } from './util/log.js'
 
 
-// eslint-disable-next-line import/prefer-default-export
 export class SearchResults extends LitElement {
   constructor() {
     super()

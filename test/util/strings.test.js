@@ -1,4 +1,4 @@
-// eslint-disable-next-line object-curly-newline
+
 import { describe, it, expect, run } from 'https://raw.githubusercontent.com/internetarchive/dyno/main/test/test.js'
 
 import {
@@ -122,7 +122,8 @@ describe('test strings.js', () => {
     expect(killspace('Hi there folks')).toBe(clean)
     expect(killspace(' Hi   there   folks')).toBe(clean)
     expect(killspace(' Hi there   folks  ')).toBe(clean)
-    // eslint-disable-next-line no-tabs
+
+    // eslint-disable-next-line @stylistic/no-tabs
     expect(killspace(' Hi	there		folks  	')).toBe(clean)
   })
 })

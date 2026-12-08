@@ -6,7 +6,6 @@ import { log } from 'https://av.archive.org/js/util/log.js'
 import ios from './util/ios.js'
 
 
-/* eslint-disable-next-line import/prefer-default-export */
 export class DetailsPage extends LitElement {
   constructor() {
     super()
@@ -168,15 +167,15 @@ table {
 
 
     ${Object.values(collex).map(
-    (val) => DetailsPage.keyval('collection', html`<a href="/details/${val}">${val}</a>`),
-  )}
+      (val) => DetailsPage.keyval('collection', html`<a href="/details/${val}">${val}</a>`),
+    )}
 
     ${Object.keys(this.mdapi.metadata).map((k) => {
-    if (['description', 'title', 'identifier', 'backup_location', 'uploader', 'collection'].indexOf(k) >= 0)
-      return ''
+      if (['description', 'title', 'identifier', 'backup_location', 'uploader', 'collection'].indexOf(k) >= 0)
+        return ''
 
-    return DetailsPage.keyval(k, this.mdapi.metadata[k])
-  })}
+      return DetailsPage.keyval(k, this.mdapi.metadata[k])
+    })}
   </table>
 </div>`
   }

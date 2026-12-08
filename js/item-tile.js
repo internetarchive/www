@@ -2,7 +2,7 @@ import { LitElement, html, css } from 'https://esm.archive.org/lit@3.2.1'
 
 import './item-stat.js'
 
-/* eslint-disable-next-line import/prefer-default-export */
+
 export class ItemTile extends LitElement {
   static get properties() {
     return {

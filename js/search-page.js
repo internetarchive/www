@@ -3,7 +3,7 @@ import { LitElement, html, css } from 'https://esm.archive.org/lit@3.2.1'
 import './search-results.js'
 import cgiarg from './util/cgiarg.js'
 
-// eslint-disable-next-line import/prefer-default-export
+
 export class SearchPage extends LitElement {
   constructor() {
     super()

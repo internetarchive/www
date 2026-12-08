@@ -112,10 +112,8 @@ function vsort(map, reverse = false) {
   const kv = Object.entries(map)
 
   if (reverse) {
-    /* eslint-disable-next-line no-nested-ternary */
     kv.sort((a, b) => (a[1] < b[1] ? 1 : (a[1] > b[1] ? -1 : 0)))
   } else {
-    /* eslint-disable-next-line no-nested-ternary */
     kv.sort((a, b) => (a[1] > b[1] ? 1 : (a[1] < b[1] ? -1 : 0)))
   }
 
@@ -155,7 +153,7 @@ function vrsort(map) {
  */
 function array_flip(map) {
   const ret = {}
-  // eslint-disable-next-line
+
   Object.entries(map).map((e) => { ret[e[1]] = e[0] })
   return ret
 }
@@ -169,7 +167,7 @@ function array_flip(map) {
  */
 function map_from_keys(ary, val = null) {
   const ret = {}
-  // eslint-disable-next-line
+
   Object.entries(ary).map((e) => { ret[e[1]] = val })
   return ret
 }
